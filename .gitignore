@@ -13,3 +13,4 @@ gen/
 .env.*
 *.obj
 *.log
+/release/
