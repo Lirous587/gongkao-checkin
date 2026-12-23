@@ -1,0 +1,15 @@
+*.exe
+*.pdb
+data/
+acceptance/
+.tools/
+node_modules/
+dist/
+target/
+gen/
+*.exe.WebView2/
+*.lnk
+.env
+.env.*
+*.obj
+*.log

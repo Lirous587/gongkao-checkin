@@ -1,0 +1,8 @@
+{
+ "$schema":"https://schema.tauri.app/config/2",
+ "productName":"公考刷题打卡","version":"2.0.0","identifier":"local.gongkao.tomato",
+ "build":{"frontendDist":"dist"},
+ "app":{"windows":[{"title":"公考刷题打卡","visible":false,"width":1140,"height":780,"minWidth":900,"minHeight":600,"center":true,"decorations":false,"backgroundColor":"#faf8f4"}],
+ "security":{"csp":"default-src 'self'; connect-src ipc: http://ipc.localhost; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:","capabilities":[{"identifier":"desk","windows":["main"],"permissions":["core:default","core:window:allow-start-dragging","core:window:allow-close","core:window:allow-toggle-maximize","core:window:allow-minimize"]}]}},
+ "bundle":{"active":false,"icon":["icons/icon.ico"]}
+}
